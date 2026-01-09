@@ -1,0 +1,31 @@
+/* Hide video metadata overlays */
+.video-content-fullscreen {
+  position: relative;
+  overflow: hidden;
+}
+
+.video-player-fullscreen {
+  position: relative;
+  overflow: hidden;
+}
+
+.video-iframe-fullscreen {
+  width: 100%;
+  height: 110%;
+  margin-top: -5%;
+  border: none;
+  background: #000;
+}
+
+/* Overlay to hide bottom metadata */
+.video-player-fullscreen::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 80px;
+  background: linear-gradient(transparent, rgba(0,0,0,1));
+  z-index: 10;
+  pointer-events: none;
+}

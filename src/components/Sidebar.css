@@ -1,0 +1,281 @@
+.sidebar {
+  display: flex;
+  height: 100vh;
+  background-color: #f3f3f3;
+  border-right: 1px solid #e0e0e0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Navigation Icons Section */
+.sidebar-nav {
+  width: 60px;
+  display: flex;
+  flex-direction: column;
+  padding: 12px 8px;
+  background-color: #ffffff;
+  border-right: 1px solid #e0e0e0;
+}
+
+/* Secondary Sidebar */
+.sidebar-secondary {
+  width: 220px;
+  flex: 1;
+  overflow-y: auto;
+  padding: 8px 0;
+}
+
+.nav-icon {
+  width: 40px;
+  height: 40px;
+  border: none;
+  background: transparent;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #616161;
+  margin-bottom: 4px;
+  transition: all 0.2s ease;
+  text-decoration: none;
+}
+
+.nav-icon:hover {
+  background-color: #f0f0f0;
+  color: #0078d4;
+}
+
+.nav-icon.active {
+  background-color: #0078d4;
+  color: #ffffff;
+}
+
+.nav-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* Sidebar Content - Removed, now using sidebar-secondary */
+
+/* Section Headers */
+.section-header {
+  padding: 8px 16px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #616161;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.section-title {
+  font-size: 11px;
+  font-weight: 600;
+  color: #616161;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Favorites Section */
+.favorites-section {
+  padding: 8px 0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.favorites-section .section-header {
+  padding: 8px 16px 4px;
+}
+
+/* Accounts Section */
+.accounts-section {
+  padding: 8px 0;
+}
+
+.account-group {
+  margin-bottom: 4px;
+}
+
+.account-header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding: 8px 12px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  transition: background-color 0.2s ease;
+}
+
+.account-header:hover {
+  background-color: #f0f0f0;
+}
+
+.expand-icon {
+  width: 16px;
+  height: 16px;
+  color: #616161;
+  margin-right: 4px;
+  flex-shrink: 0;
+}
+
+.account-name {
+  font-size: 13px;
+  color: #323130;
+  font-weight: 500;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Folder List */
+.folder-list {
+  padding-left: 8px;
+}
+
+.folder-item {
+  display: flex;
+  align-items: center;
+  padding: 6px 12px 6px 24px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  position: relative;
+}
+
+.folder-item:hover {
+  background-color: #f0f0f0;
+}
+
+.folder-icon {
+  width: 16px;
+  height: 16px;
+  color: #616161;
+  margin-right: 8px;
+  flex-shrink: 0;
+}
+
+.folder-name {
+  flex: 1;
+  font-size: 13px;
+  color: #323130;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.unread-count,
+.item-count {
+  font-size: 12px;
+  color: #616161;
+  font-weight: 500;
+  margin-left: 8px;
+  padding: 2px 6px;
+  background-color: #e0e0e0;
+  border-radius: 10px;
+  min-width: 24px;
+  text-align: center;
+}
+
+.unread-count {
+  background-color: #0078d4;
+  color: #ffffff;
+}
+
+/* Add Account Button */
+.add-account-btn {
+  display: flex;
+  align-items: center;
+  padding: 10px 16px;
+  margin: 8px 12px;
+  background: transparent;
+  border: 1px dashed #c0c0c0;
+  border-radius: 4px;
+  cursor: pointer;
+  color: #0078d4;
+  font-size: 13px;
+  transition: all 0.2s ease;
+}
+
+.add-account-btn:hover {
+  background-color: #f0f0f0;
+  border-color: #0078d4;
+}
+
+.add-icon {
+  width: 16px;
+  height: 16px;
+  margin-right: 8px;
+}
+
+/* Module Info Section */
+.module-info {
+  padding: 24px 16px;
+  text-align: center;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.module-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #323130;
+  margin-bottom: 8px;
+}
+
+.module-description {
+  font-size: 14px;
+  color: #616161;
+  line-height: 1.4;
+}
+
+/* Empty Sidebar */
+.empty-sidebar {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 8px 0;
+}
+
+/* Sign Out Button */
+.signout-btn {
+  display: flex;
+  align-items: center;
+  padding: 12px 16px;
+  background: transparent;
+  border: none;
+  color: #616161;
+  cursor: pointer;
+  font-size: 14px;
+  width: 100%;
+  text-align: left;
+  margin-top: 16px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.signout-btn:hover {
+  background-color: #f0f0f0;
+}
+
+.signout-icon {
+  width: 16px;
+  height: 16px;
+  margin-right: 8px;
+}
+
+/* Scrollbar Styling */
+.sidebar-content::-webkit-scrollbar {
+  width: 8px;
+}
+
+.sidebar-content::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.sidebar-content::-webkit-scrollbar-thumb {
+  background: #c0c0c0;
+  border-radius: 4px;
+}
+
+.sidebar-content::-webkit-scrollbar-thumb:hover {
+  background: #a0a0a0;
+}
+
